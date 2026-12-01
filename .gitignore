@@ -1,0 +1,15 @@
+# Python bytecode and virtual environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor settings and job-description notes are not part of this demo.
+.vscode/
+jd.md
+
+# Local WebDriver binaries and test outputs.
+chromedriver.exe
+*.log
+screenshots/
+jd.md
